@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Assignments Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard">
+        <header>
+            <h1>ES6 Assignments Dashboard</h1>
+            <p>Simple combined output for assignments 1 to 5</p>
+        </header>
+
+        <section class="assignment">
+            <h2>Assignment 1: E-Commerce Filter</h2>
+            <div class="controls">
+                <label for="productCategory">Category</label>
+                <select id="productCategory">
+                    <option value="All">All</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Home">Home</option>
+                </select>
+
+                <label for="productSort">Sort</label>
+                <select id="productSort">
+                    <option value="popularity">Popularity</option>
+                    <option value="priceLow">Price: Low to High</option>
+                    <option value="priceHigh">Price: High to Low</option>
+                </select>
+            </div>
+            <div id="productList" class="grid"></div>
+        </section>
+
+        <section class="assignment">
+            <h2>Assignment 2: Data Analytics Dashboard</h2>
+            <div id="salesOutput" class="grid"></div>
+        </section>
+
+        <section class="assignment">
+            <h2>Assignment 3: API Response Handler</h2>
+            <div id="apiOutput" class="grid"></div>
+        </section>
+
+        <section class="assignment">
+            <h2>Assignment 4: State Management</h2>
+            <div id="stateOutput" class="grid"></div>
+        </section>
+
+        <section class="assignment">
+            <h2>Assignment 5: User Management Dashboard</h2>
+            <div class="controls">
+                <label for="departmentFilter">Department</label>
+                <select id="departmentFilter">
+                    <option value="All">All</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="HR">HR</option>
+                    <option value="Sales">Sales</option>
+                    <option value="Marketing">Marketing</option>
+                </select>
+
+                <label for="statusFilter">Status</label>
+                <select id="statusFilter">
+                    <option value="All">All</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+            </div>
+
+            <h3>Users</h3>
+            <div id="userList" class="grid"></div>
+
+            <h3>Department Summary</h3>
+            <div id="summaryList" class="grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
